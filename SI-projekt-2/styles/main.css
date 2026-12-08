@@ -1,0 +1,35 @@
+div#restOfThePage {
+  display: flex;
+  flex-direction: column;
+}
+
+header#upperPart {
+  display: flex;
+}
+
+header#upperPart ul {
+  display: flex;
+  flex-direction: row;
+}
+
+#accountSection {
+  display: flex;
+}
+
+.profileButton {
+  width: 105px;
+  height: 43px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+#logIn {
+  background-color: #c2410c;
+  color: white;
+}
+
+#signUp {
+  background-color: #fdece7;
+  color: #b4381a;
+}

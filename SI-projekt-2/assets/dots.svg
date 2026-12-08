@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 24" width="88" height="24" role="img" aria-label="Wskaźnik paginacji: 1 z 4">
+  <circle cx="12" cy="12" r="7.5" fill="#D95338" />
+  <circle cx="34" cy="12" r="5" fill="#CCCCCC" />
+  <circle cx="52" cy="12" r="5" fill="#CCCCCC" />
+  <circle cx="70" cy="12" r="5" fill="#CCCCCC" />
+</svg>

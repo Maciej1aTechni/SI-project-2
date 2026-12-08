@@ -1,0 +1,31 @@
+#leftSidebar {
+  width: 96px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  border-right: 1px solid #eaeaea;
+  align-items: center;
+  position: relative;
+}
+
+#leftSidebar > img.sidebaricon {
+  width: 24px;
+  height: 24px;
+}
+
+#menuicon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #f5f5f5;
+  border-radius: 12px;
+  position: absolute;
+  top: 50%;
+}
+
+#searchicon {
+  margin-top: 38px;
+}
