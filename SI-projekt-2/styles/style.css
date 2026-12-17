@@ -7,6 +7,7 @@
 body {
   display: flex;
   flex-direction: row;
+  gap: 48px;
 }
 
 #upperPart,
@@ -16,6 +17,12 @@ body {
   font-family: var(--font-one);
 }
 
-#stats {
+#stats,
+#counter {
   font-family: var(--font-alt);
+}
+
+button {
+  background-color: transparent;
+  border: none;
 }
