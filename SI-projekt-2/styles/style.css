@@ -1,7 +1,21 @@
+:root {
+  --active-color: #15803d;
+  --font-one: 'Gelasio', georgia, serif;
+  --font-alt: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
 body {
   display: flex;
   flex-direction: row;
 }
 
+#upperPart,
+#title,
+#description,
+#classicTitle {
+  font-family: var(--font-one);
+}
 
-
+#stats {
+  font-family: var(--font-alt);
+}

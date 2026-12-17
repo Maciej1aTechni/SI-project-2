@@ -4,25 +4,76 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://googleapis.com" />
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/normalize.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/aside.css" />
+    <link rel="icon" href="assets/burger.svg" />
     <title>SI-project-2</title>
   </head>
 
   <body>
     <!-- flex-direction: row -->
-    <aside id="leftSidebar"></aside>
-
+    <aside id="leftSidebar">
+      <div id="menuicon">
+        <img class="sidebaricon" src="assets/menu.svg" alt="menuicon" />
+      </div>
+      <img
+        class="sidebaricon"
+        id="searchicon"
+        src="assets/search.svg"
+        alt="searchicon"
+      />
+    </aside>
     <div id="restOfThePage">
       <!-- flex-direction: column -->
 
       <header id="upperPart">
         <!-- flex-direction: row -->
-        <nav id="navigationBar"></nav>
-        <div id="accountSection"></div>
+        <nav id="navigationBar">
+          <ul>
+            <li>Home</li>
+            <li class="active">Products</li>
+            <li>Recipes</li>
+            <li>About</li>
+          </ul>
+        </nav>
+        <div id="accountSection">
+          <button class="profileButton" id="logIn">Log In</button>
+          <button class="profileButton" id="signUp">Sign Up</button>
+        </div>
       </header>
 
       <main id="menu">
         <!-- flex-direction: row -->
-        <article id="classicBurger"></article>
+        <article id="classicBurger">
+          <div id="upperStripe">
+            <img id="classicDots" src="assets/dots.svg" alt="pics" />
+            <div class="calories">
+              <span>476</span>
+              <span>kcal</span>
+            </div>
+          </div>
+          <img id="classic" src="assets/classic.svg" alt="" />
+          <div id="classicDescription">
+            <span id="classicTitle">Classic Burger</span>
+            <ul id="stats">
+              <li>Fat - <span>26 g</span></li>
+              <li>Saturates - <span>10 g</span></li>
+              <li>Sugars - <span>18 g</span></li>
+              <li>Salt - <span>1 g</span></li>
+            </ul>
+            <span id="description"
+              >The classic burger is an all-time BBQ favourite. Juicy beef
+              patties with crispy bacon, cheddar, onion, tomato and fresh
+              lettuce, all tucked into a toasted sesame bun.</span
+            >
+          </div>
+        </article>
         <section id="moreBurgers">
           <article id="doubleBurger" class="burger-card"></article>
           <article id="greenBurger" class="burger-card"></article>
