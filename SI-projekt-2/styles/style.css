@@ -13,16 +13,24 @@ body {
 #upperPart,
 #title,
 #description,
-#classicTitle {
+#classicTitle,
+.moreTitle {
   font-family: var(--font-one);
 }
 
 #stats,
-#counter {
+#counter,
+.calories,
+.moreCalories,
+.morePrice {
   font-family: var(--font-alt);
 }
 
 button {
   background-color: transparent;
   border: none;
+}
+
+.kcal {
+  color: #6b6b6b;
 }

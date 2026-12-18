@@ -57,8 +57,8 @@
           <div id="upperStripe">
             <img id="classicDots" src="assets/dots.svg" alt="pics" />
             <div class="calories">
-              <span>476</span>
-              <span>kcal</span>
+              <span class="kcalNum">476</span>
+              <span class="kcal">kcal</span>
             </div>
           </div>
           <img id="classic" src="assets/classic.svg" alt="" />
@@ -77,12 +77,12 @@
             >
           </div>
           <div id="bottomStripe">
-            <div id="counter">
-              <button id="less">
+            <div id="counter" class="counter">
+              <button class="less">
                 <img class="icon" src="assets/minusicon.svg" alt="minus" />
               </button>
-              <span id="count">0</span>
-              <button id="more">
+              <span class="count">0</span>
+              <button class="more">
                 <img class="icon" src="assets/plusicon.svg" alt="plus" />
               </button>
             </div>
@@ -96,9 +96,42 @@
           </div>
         </article>
         <section id="moreBurgers">
-          <article id="doubleBurger" class="burger-card"></article>
+          <article id="doubleBurger" class="burger-card">
+            <div class="moreUpperStripe">
+              <img src="assets/dots.svg" alt="" class="moreDots" />
+              <div class="moreCalories">
+                <span class="kcalNum">362</span>
+                <span class="kcal">kcal</span>
+              </div>
+            </div>
+            <img src="assets/double.svg" alt="picture" class="smallBurger" />
+            <span class="moreTitle">Double Burger</span>
+            <div class="moreBurgersDescription">
+              <span class="moreDescription"
+                >Two beef patties, double cheddar, tomato and crisp
+                lettuce.</span
+              >
+            </div>
+            <div class="moreBottomStripe">
+              <div id="moreCounter" class="counter">
+                <button id="doubleLess" class="less">
+                  <img src="assets/minusicon.svg" alt="minus" />
+                </button>
+                <span class="count">0</span>
+                <button id="doubleMore" class="more">
+                  <img src="assets/plusicon.svg" alt="plus" />
+                </button>
+              </div>
+              <div class="morePriceCart">
+                <span class="morePrice">$18</span>
+                <button class="moreCart">
+                  <img src="assets/carticon.svg" alt="addToCart" />
+                </button>
+              </div>
+            </div>
+          </article>
           <article id="greenBurger" class="burger-card"></article>
-          <article id="tajChiliBurger" class="burger-card"></article>
+          <article id="tajChiliBurger" class="burger-card">w3rxw</article>
           <article id="healthyBurger" class="burger-card"></article>
         </section>
       </main>

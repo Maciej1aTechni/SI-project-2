@@ -1,6 +1,6 @@
 #classicBurger {
   padding: 36px;
-  padding-bottom: 72px;
+  padding-bottom: 60px;
   position: relative;
   border: 1px solid #e8e8e8;
   border-radius: 32px;
@@ -36,7 +36,7 @@
 }
 
 #classic {
-  width: 300px;
+  width: 325px;
   height: auto;
 }
 
